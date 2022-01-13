@@ -5,5 +5,5 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 # WearableLearning Android Development
 
 
-1. Android Development Environment Setup
+1. [Android Development Environment Setup](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Environment-Setup#wearablelearning-android-development-environment-setup)
 2. [Android Development Process and Workflow](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Process#wearablelearning-android-development-process)
