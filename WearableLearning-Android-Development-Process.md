@@ -41,7 +41,7 @@ To create a development branch, create a branch on GitHub from either the `maste
 
 When naming a development branch, the naming format to follow is: `dev-<yourname>-<mmddyyyy_of_branch_creation>`
 
-Example: [Francisco](https://github.com/franciscastro) is a WearableLearning Android developer and wants to create a new development branch to write code for a new feature. He created a new development branch from the `master` branch on January 10, 2022. His new development branch is thus named `dev-francisco-01102022`.
+> Example: [Francisco](https://github.com/franciscastro) is a WearableLearning Android developer and wants to create a new development branch to write code for a new feature. He created a new development branch from the `master` branch on January 10, 2022. His new development branch is thus named `dev-francisco-01102022`.
 
 ### Step 2: Write and commit code to the development branch
 
@@ -49,7 +49,7 @@ Once you've created your development branch (e.g., `dev-francisco-01102022`), yo
 
 A key component of your development work are the *code commits* that you will be committing to your development branch. Your commits should *always* have a *commit message*. Your code commit messages should be descriptive of the changes you made so that the commits can be referenced later during testing and code review. 
 
-Example: [Francisco](https://github.com/franciscastro) needed to add a new `TextView` element in the app interface that displays information to the user. After he finishes adding the code to successfully implement this, he commits his changes to his development branch with the commit message: `Added the username TextView element to display the username on screen`.
+> Example: [Francisco](https://github.com/franciscastro) needed to add a new `TextView` element in the app interface that displays information to the user. After he finishes adding the code to successfully implement this, he commits his changes to his development branch with the commit message: `Added the username TextView element to display the username on screen`.
 
 Additional information on code commits is available in [GitHub Docs](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits).
 
