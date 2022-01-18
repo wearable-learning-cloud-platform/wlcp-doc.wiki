@@ -1,1 +1,1 @@
-# WearableLearning Android Development Practices Wiki
+# WearableLearning Android Development Practices
