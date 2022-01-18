@@ -3,6 +3,11 @@
 Development on the *WearableLearning Android app* is primarily driven by GitHub branch management. This wiki page provides information on the key git branches used for the WearableLearning Android app development, the development flow and processes followed for app development, and how to manage branches for local development.
 
 
+## WearableLearning Android App Repository
+
+The main repository (shorthand: "_repo_") for WearableLearning Android app development is the [`wlcp-android-app`](https://github.com/wearable-learning-cloud-platform/wlcp-android-app) repo. This is one of the repos within the [`wearable-learning-cloud-platform`](https://github.com/wearable-learning-cloud-platform) project and houses all the branches used for development by the WearableLearning Android app development team.
+
+
 ## WearableLearning Android App Branches
 
 There are three (3) main branches used for WearableLearning Android app development:
@@ -33,6 +38,7 @@ The Android app features development process for WearableLearning follows this w
 
 Each of these steps are discussed in more detail below.
 
+
 ### Step 1: Create a development branch
 
 The first step to developing code for the WearableLearning Android app is to create a new **development branch**. All your code development will be committed to this development branch. Each WearableLearning Android app developer will have their own development branch. 
@@ -43,14 +49,52 @@ When naming a development branch, the naming format to follow is: `dev-<yourname
 
 > Example: [Francisco](https://github.com/franciscastro) is a WearableLearning Android developer and wants to create a new development branch to write code for a new feature. He created a new development branch from the `master` branch on January 10, 2022. His new development branch is thus named `dev-francisco-01102022`.
 
+
 ### Step 2: Write and commit code to the development branch
 
-Once you've created your development branch (e.g., `dev-francisco-01102022`), you can now work on the code in your development branch. Typically, you would be developing your code in Android Studio wherein you can use the Git features of Android Studio to work with the WearableLearning Android app project GitHub repository.
+Once you've created your development branch (e.g., `dev-francisco-01102022`), you can now work on the WearableLearning Android app code in your development branch. Typically, you would be developing your code in [Android Studio](https://developer.android.com/studio) wherein you can use the Git features of Android Studio to work with the WearableLearning Android app project GitHub repository.
 
-A key component of your development work are the *code commits* that you will be committing to your development branch. Your commits should *always* have a *commit message*. Your code commit messages should be descriptive of the changes you made so that the commits can be referenced later during testing and code review. 
+One key component of your development work are the *code commits* that you will be committing to your development branch. Your commits should *always* have a *commit message*. Your code commit messages should be descriptive of the changes you made so that the commits can be referenced later during testing and code review. 
+
+Some guidelines for effective code commit messages are as follows:
+* Succinctly describes the changes/updates/additions for the code commit
+* References the appropriate GitHub issue number (if any)
+* Succinctly describes any existing issues for the code commit
 
 > Example: [Francisco](https://github.com/franciscastro) needed to add a new `TextView` element in the app interface that displays information to the user. After he finishes adding the code to successfully implement this, he commits his changes to his development branch with the commit message: `Added the username TextView element to display the username on screen`.
 
 Additional information on code commits is available in [GitHub Docs](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits).
 
-### Step 3: Push review-ready updates to the `dev-test` branch
+Another key component of your development work are the *development practices* to follow when developing code for the WearableLearning Android app. These development practices include guidelines for writing consistent code documentation, object/variable naming practices, and others. You can read the development practices for our team from the [WearableLearning Android App Development Practices]() wiki page.
+
+
+### Step 3: Push review-ready updates to the `dev-test` branch code review and testing
+
+When the feature code you've developed is ready for review, push your **development branch** to the `dev-test` branch for code review and testing. Once you've successfully pushed your review-ready updates to `dev-test`, another member of the team will review and test your code.
+
+Typically, testing consists of the following review items:
+1. Reviewing the functionality of the feature or code change introduced
+2. Reviewing the code structure and formatting according to the [WearableLearning Android App Development Practices]()
+3. Identifying potential bugs and security breaches in the code
+4. Reviewing edge cases
+
+If the code reviewer finds any items that need to be addressed such as bugs, broken functionality, potential security flaws, or code restructuring, the code reviewer will write up these concerns and review them with you to determine the best solutions to address these review items. You can then address these concerns in your **development branch** and repeat this step (i.e., push your updated **development branch** to `dev-test`) for another review until all review items have been addressed and the feature is *stabilized* and ready to be deployed to the `dev-predeploy` branch.
+
+
+### Step 4: Push reviewed and stabilized updates within the `dev-test` branch into the `dev-predeploy` branch
+
+When the feature code has been reviewed and stabilized within `dev-test`, the *stable* `dev-test` branch is then pushed to the `dev-predeploy` branch. Only reviewed and stabilized code within `dev-test` should be pushed to `dev-predeploy` to minimize breaking other stable code. As different WearableLearning Android app developers push the different feature code they developed into `dev-test`, the merging of the code could introduce conflicts, bugs, and other critical concerns. The stabilization of the codebase is thus a key step within `dev-test` prior to pushing into `dev-predeploy`. Developers should collaborate to address these concerns, especially when feature code from different developers interact with each other. 
+
+
+### Step 5: Merge reviewed and stabilized updates within the `dev-predeploy` branch into the `master` branch`
+
+Because the `dev-predeploy` branch is the *production-like* branch, updates to this branch would be tested in an environment most similar to the *production-live* `master` branch. This includes (among others) testing with live *production-like* databases and API calls. This typically involves the process of **dogfooding** where the development team generates the APK (Android package file) from the `dev-predeploy` codebase, installs the APK in the test devices of the developers, and tests out the features that were introduced into the `dev-predeploy` branch.
+
+The `dev-predeploy` branch is also the branch that would be used for *user testing*. This typically involves generating the APK from the `dev-predeploy` codebase and then installing the APK in test devices for testers to use and interact with. The developer of the features to be tested leads the development of the user testing processes and scripts, assisted by the development team (to at least ensure test coverage).
+
+If any review items that need to be addressed such as bugs, broken functionality, potential security flaws, or code restructuring are found from the dogfooding and user testing sessions, the feature developers will write up these concerns and review them with the team to determine the best solutions to address the review items. The feature developers will then address the concerns in their **development branches** and repeat Step 2 onwards until all review items have been addressed and the features are *stabilized* and ready to be deployed from the `dev-predeploy` branch to the `master` branch for live deployment.
+
+The `dev-predeploy` branch thus serves as a protective staging layer for different stable feature code that will later be pushed into the production-live `master` branch.
+
+
+### Step 6: Remove the feature **development branches** for cleanup after clearing all pending updates and reviews
