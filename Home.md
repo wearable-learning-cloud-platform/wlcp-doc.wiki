@@ -18,3 +18,8 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 # WearableLearning Website Development
 
 1. Website Development Environment Setup
+
+# WearableLearning Release Notes
+
+1. [2022]()
+2. [2023]()
