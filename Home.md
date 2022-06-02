@@ -7,6 +7,7 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 1. [Android Development Environment Setup](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Environment-Setup#wearablelearning-android-development-environment-setup)
 2. [Android Development Process and Workflow](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Process#wearablelearning-android-development-process)
 3. [Android Development Practices](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Practices#wearablelearning-android-development-practices)
+4. [ERSP WearableLearning Android Development Wiki](https://github.com/wearable-learning-cloud-platform/wlcp-android-app/wiki/ERSP-WearableLearning-Android-Development-Wiki) (_Note: This is for UMass Amherst ERSP students_)
 
 
 # WearableLearning Platform Development
