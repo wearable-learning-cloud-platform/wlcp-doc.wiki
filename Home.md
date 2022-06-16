@@ -30,5 +30,5 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 
 # WearableLearning Brand Guidelines
 
-1. [Color palettes]()
+1. [Color palettes](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Color-Palettes)
 2. [Logos and icons]()
