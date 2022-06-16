@@ -1,6 +1,6 @@
 # Wearable Learning Cloud Platform Developers Wiki
 
-Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki is the main resource for WearableLearning platform developers and provides information for software development on the back-end, web front-end, mobile, and website platforms. This wiki also provides information on development environment setup and the software development flow and processes we follow.
+Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki is the main resource for WearableLearning platform developers and provides information for software development on the back-end, web front-end, mobile, and website platforms. This wiki also provides information on development environment setup, the software development flow and processes we follow, and our brand guidelines.
 
 # WearableLearning Android Development
 
@@ -12,15 +12,23 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 
 # WearableLearning Platform Development
 
-1. Platform Development Environment Setup
-2. Platform Development Process and Workflow
+1. [Platform Development Environment Setup]()
+2. [Platform Development Process and Workflow]()
 
 
 # WearableLearning Website Development
 
-1. Website Development Environment Setup
+1. [Website Development Environment Setup]()
+2. [Website Development Workflow]()
+
 
 # WearableLearning Release Notes
 
 1. [2022]()
 2. [2023]()
+
+
+# WearableLearning Brand Guidelines
+
+1. [Color palettes]()
+2. [Logos and icons]()
