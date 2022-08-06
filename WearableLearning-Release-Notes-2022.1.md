@@ -1,4 +1,4 @@
-# WearableLearning Release Notes 2022
+# WearableLearning Release Notes 2022.1
 
 _Last update: [Francisco Castro](https://github.com/franciscastro)_
 
