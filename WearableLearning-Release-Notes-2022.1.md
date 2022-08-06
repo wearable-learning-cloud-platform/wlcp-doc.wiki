@@ -2,7 +2,7 @@
 
 _Last update: [Francisco Castro](https://github.com/franciscastro)_
 
-This **WearableLearning Release Notes** details new features added, bug fixes, and feature updates to the WearableLearning platform ecosystem. 
+These **WearableLearning Release Notes** details new features added, bug fixes, and feature updates to the WearableLearning platform ecosystem. 
 
 Development Milestones included: 
 [Winter 2022](https://github.com/wearable-learning-cloud-platform/wlcp-issues/milestone/2?closed=1)
