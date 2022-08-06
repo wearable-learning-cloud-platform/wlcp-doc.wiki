@@ -9,10 +9,15 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 ### Game Editor
 
-* [#150](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/150)
-**New Saving and Loading system with Save History**
+* [#27](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/27)
+**| Undo and Redo functionality**
 
-> The Game Editor now has a new Saving and Loading system which uses a Save History model for users to track saves of their game. Changes in the game (_e.g._ editing a state) are _autosaved_ and appears in the Save History. Users can also do a _manual save_ which enables users to name or label their save point.
+> The Game Editor now has Undo and Redo functionalities to enable users to easily undo and redo immediate changes in their game.
+
+* [#150](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/150)
+**| Saving and Loading system with Save History**
+
+> The Game Editor now has a new Saving and Loading system which uses a Save History model for users to track saves of their game. Changes in the game (_e.g.,_ editing a state) are _autosaved_ and appears in the Save History. Users can also do a _manual save_ which enables users to name or label their save point.
 
 ### Android App - Game Player
 
@@ -25,10 +30,23 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 ### Game Editor
 
-* [#209](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/209) 
+* [#184](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/184)
+**| Game Editor toolbar updated for small screens**
+
+> The Game Editor toolbar now collapses toolbar options into a drop-down to accommodate smaller screen sizes or browser resizing.
+
+* [#209](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/209), 
+[#231](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/231) 
 **| Clearer game loading experience**
 
 > The game loading screen now clearly displays your game selections for loading them into the editor. This makes it easier to find and load games for you to edit.
+
+### WearableLearning Web Platform
+
+* [#149](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/149)
+**| Platform user input elements updated**
+
+> User input elements (_e.g.,_ textboxes, selection dialogs) across the WearableLearning Game Editor, Game Manager, and Game Player interfaces have been updated to ensure that user inputs are secure and behave consistently across the platform.
 
 
 ## Bug Fixes
@@ -45,6 +63,7 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 > You can now upload multiple files like images, sound, and video to display different media to different teams. This enables you to move players from different teams to different parts of the game and provide a various game experiences to players.
 
+
 ### Game Player (Browser)
 
 * [#215](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/215)
@@ -52,8 +71,12 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 > We've fixed a bug that caused some server connectivity issues when loading games to play. All backend server systems have now been updated to their latest versions and settings have been updated for a smoother game connection experience.
 
-* [#216](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/216)
-**| Improved game playing experience**
+* [#216](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/216), 
+[#225](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/225)
+**| Improved game playing screen displays**
 
-> We've fixed a bug where some game resources like text or images aren't loading properly. All game resources now load completely on the screen so users have a smoother experience playing games.
+> We've fixed bugs where some game resources (_e.g.,_ text or images) do not load properly, or some UI elements (_e.g.,_ buttons) become hidden after user interaction. All game resources now load completely on the game screens and game element interactions have been updated so users have a smoother experience playing games.
+
+* [#232](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/232)
+**| **
 
