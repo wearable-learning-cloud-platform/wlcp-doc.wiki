@@ -4,6 +4,9 @@ _Last update: [Francisco Castro](https://github.com/franciscastro)_
 
 This **WearableLearning Release Notes** details new features added, bug fixes, and feature updates to the WearableLearning platform ecosystem for 2022. 
 
+Milestones included: 
+[Winter 2022](https://github.com/wearable-learning-cloud-platform/wlcp-issues/milestone/2?closed=1)
+
 
 ## New Features
 
@@ -22,6 +25,7 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 ### Android App - Game Player
 
 * [#35](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/35)
+**| Android app for Game Playing on mobile**
 
 > An Android app has been developed to improve the game playing experience on mobile. This enables a smoother game playing experience and avoid issues related to browser performance.
 
@@ -30,10 +34,22 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 ### Game Editor
 
-* [#184](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/184)
-**| Game Editor toolbar updated for small screens**
+* [#15](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/15)
+**| Button renaming**
 
-> The Game Editor toolbar now collapses toolbar options into a drop-down to accommodate smaller screen sizes or browser resizing.
+> The buttons for the transitions can now be renamed. This enables an enhanced game playing experience to clearly indicate game pathways within the games through buttons.
+
+* [#22](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/22)
+**| Updated transition editor to display 'Else' input**
+
+> The Transition Editor now has an option for 'All other inputs' that enables user to explicitly declare behavior for any other input for the color sequence and text entry transitions.
+
+* [#166](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/166),
+[#184](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/184), 
+[#187](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/187)
+**| Game Editor updated for small screens**
+
+> The Game Editor now accommodates small screens. The toolbar now collapses toolbar options into a drop-down to accommodate smaller screen sizes or browser resizing. The Game Editor dialog elements and scrollbars have been updated to adjust to screen/browser resizing.
 
 * [#209](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/209), 
 [#231](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/231) 
@@ -53,6 +69,11 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 ### Game Editor
 
+* [#177](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/177)
+**| Un-selectable user interface elements updated**
+
+> User interface elements in the Game Editor that do not require user interaction are now updated to prevent user interactions such as highlighting. This enables users to correctly focus on game editing interface elements.
+
 * [#185](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/185)
 **| Modifying transitions now provides clearer indicators**
 
@@ -63,6 +84,23 @@ This **WearableLearning Release Notes** details new features added, bug fixes, a
 
 > You can now upload multiple files like images, sound, and video to display different media to different teams. This enables you to move players from different teams to different parts of the game and provide a various game experiences to players.
 
+* [#221](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/221)
+**| Transition deletion functionality fixed**
+
+> Deleting transitions now provides a smoother experience across different ways to delete transitions (_e.g.,_ removing states and connections linked to a transition).
+
+### Game Manager
+
+* [#181](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/181)
+**| Game Manager start game dialog fixed**
+
+> The Game Manager start game dialog now displays the correct prompts and instructions for starting games.
+
+* [#175](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/175), 
+[#211](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/221)
+**| Game instance interactions updated**
+
+> Interactions related to starting or ending game instances have now been updated to improve user experience. Game instance tiles now appear/disappear immediately after starting/ending game instances without needing to refresh the game manager. 
 
 ### Game Player (Browser)
 
