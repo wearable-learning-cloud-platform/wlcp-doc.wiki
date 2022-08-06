@@ -26,8 +26,6 @@ Development Milestones included:
 
 > Randomization can now be added as a transition between states. This enables the creation of games with transitions that routes players to random transitions.
 
-### Game Player: Browser
-
 
 ## Feature Updates
 
@@ -43,12 +41,6 @@ Development Milestones included:
 [#167](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/167)
 
 > The WearableLearning Game Editor interface has been updated to remove deprecated interface elements and reposition interface elements for a cleaner interface and a better user experience.
-
-### Game Player: Browser
-
-### WearableLearning Web Platform
-
-### WearableLearning Website ([wearablelearning.org](http://wearablelearning.org/))
 
 
 ## Bug Fixes
@@ -68,7 +60,8 @@ Development Milestones included:
 * **Game saving/rename/copy updated |**
 [#130](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/130), 
 [#136](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/136), 
-[#144](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/144)
+[#144](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/144), 
+[#151](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/151)
 
 > The game saving feature has been updated to address issues related to copying games, renaming games, and saving a game using a name that already exists in the database.
 
@@ -78,17 +71,19 @@ Development Milestones included:
 > Transitions have been updated to check for similarity on text and color sequence input. This enables users to track the inputs they use in their game designs.
 
 * **Transition implementation updated |**
+[#122](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/122), 
 [#131](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/131), 
 [#135](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/135), 
 [#143](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/143)
 
 > The internal technical implementation of transitions has been updated to address errors.
 
-### Game Manager
-
-### Game Player: Browser
-
 ### WearableLearning Development and Engineering Tools
+
+* **Session timeouts updated |**
+[#115](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/115)
+
+> Session timeouts have been updated to address user access issues.
 
 * **Language locale implementations updated |**
 [#119](https://github.com/wearable-learning-cloud-platform/wlcp-issues/issues/119), 
