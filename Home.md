@@ -26,6 +26,7 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 
 1. [2021.1](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Release-Notes-2021.1)
 2. [2022.1](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Release-Notes-2022.1)
+3. [2022.2](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Release-Notes-2022.2)
 
 
 # WearableLearning Brand Guidelines
