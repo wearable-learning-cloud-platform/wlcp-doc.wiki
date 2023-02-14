@@ -12,7 +12,7 @@ Welcome to the **Wearable Learning Cloud Platform Developers Wiki**! This wiki i
 
 # WearableLearning Platform Development
 
-1. [Platform Development Environment Setup]()
+1. [Platform Development Environment Setup](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Platform-Development-Environment-Setup)
 2. [Platform Development Process and Workflow]()
 
 
