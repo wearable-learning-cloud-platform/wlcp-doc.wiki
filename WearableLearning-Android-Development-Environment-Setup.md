@@ -20,3 +20,17 @@ From the *Welcome to Android Studio* screen, select *Get from VCS*. You will be 
 
 ### Step 4: Find the Source Code
 
+You should [Get to know the Android Studio UI](https://developer.android.com/studio/intro/user-interface) before continuing. To find the source code, make sure *Project* is selected in the *Tool window bar* and *Android* is selected at the top of the *Tool window*. Expand *app* > *java* > *com.example.wearablelearning*. All Kotlin files are in this folder. Expand *res*. All resource files are in the subfolders of *res*.
+
+### Step 5: Run *WLApp* in an Emulator
+
+In the *Toolbar*, you should see *No Devices*. Select *Device Manager*. In the *Device Manager*, you have two device options: *Virtual* and *Physical*. To use an emulated device, select *Virtual* and click *Create device*. The *Select Hardware* screen will pop-up. Select a device (Pixels are a safe choice) and click Next. Select a system image (*i.e.,* API release). You will have to download the system image before using it (click the download icon to the right of the *Release Name*. Finish the virtual device configuration.
+
+In the *Device Manager*, you should see the virtual device you just created. Select the *Launch this AVD in the emulator* button (the triangle under *Actions*). The emulator will take a few moments to load, but once loaded you should see *WLApp* load in the emulator.
+
+## Additional Resources
+If you are new to Android Studio or haven't used it in a while, check out the resources below:
+* [Meet Android Studio](https://developer.android.com/studio/intro)
+* [Get to know the Android Studio UI](https://developer.android.com/studio/intro/user-interface)
+* [Android Basics in Kotlin](https://developer.android.com/courses/android-basics-kotlin/course?gclid=CjwKCAjwrdmhBhBBEiwA4Hx5g8HyK6CM2YXz4Cu9tKYeu33VIx_d4FLph8q2lkxYRSXqoNzJZp-KnBoCciwQAvD_BwE&gclsrc=aw.ds)
+* [How to Use Git in Android Studio](https://betterprogramming.pub/how-to-use-git-in-android-studio-part-1-a8a554006aad) (important: you should follow the [WearableLearning Android Development Process](https://github.com/wearable-learning-cloud-platform/wlcp-doc/wiki/WearableLearning-Android-Development-Process#wearablelearning-android-development-process).
